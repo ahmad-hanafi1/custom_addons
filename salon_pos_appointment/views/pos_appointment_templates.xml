@@ -1,0 +1,43 @@
+<odoo>
+    <templates id="pos_appointment_templates" xml:space="preserve">
+        <t t-name="PosAppointmentPopup">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title">Salon Appointments</h4>
+                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true">×</span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <t t-if="appointments.length > 0">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Customer</th>
+                                        <th>Start</th>
+                                        <th>End</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t t-foreach="appointments" t-as="ap">
+                                        <tr>
+                                            <td><t t-esc="ap.name"/></td>
+                                            <td><t t-esc="ap.partner_id"/></td>
+                                            <td><t t-esc="ap.start"/></td>
+                                            <td><t t-esc="ap.stop"/></td>
+                                        </tr>
+                                    </t>
+                                </tbody>
+                            </table>
+                        </t>
+                        <t t-if="appointments.length == 0">
+                            <p>No salon appointments scheduled.</p>
+                        </t>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </templates>
+</odoo>

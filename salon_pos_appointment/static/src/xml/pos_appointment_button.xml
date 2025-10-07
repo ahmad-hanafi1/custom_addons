@@ -1,0 +1,7 @@
+<templates id="template" xml:space="preserve">
+    <t t-name="AppointmentButton">
+        <button type="button" class="btn btn-primary oe_pos_button_appointment">
+            <i class="fa fa-calendar"></i> Appointments
+        </button>
+    </t>
+</templates>

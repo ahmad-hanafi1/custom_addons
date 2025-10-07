@@ -1,0 +1,4 @@
+<odoo>
+    <menuitem id="menu_salon_appointments_root" name="Salon POS Appointments"
+              parent="point_of_sale.menu_point_root" sequence="99" action="calendar.action_calendar_event"/>
+</odoo>
